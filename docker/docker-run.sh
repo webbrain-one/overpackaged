@@ -15,6 +15,7 @@ mkdir -p ${CACHE_DIR}/cargo
 
 sudo -E \
 docker run -u $(id -u):$(id -g) \
+-e HOME=/home/builder \
 -e WHEEL_DIR=${WHEEL_DIR} \
 -e SOURCE_DIR=${SOURCE_DIR} \
 -e BUILD_DIR=${BUILD_DIR} \
